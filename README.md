@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="logo.jpg" width="150" alt="CommerceIQ Logo">
+</p>
+
 # CommerceIQ — E-commerce Analytics Agent
 
 A Python-powered AI agent skill that transforms
@@ -43,7 +47,7 @@ CSV Dataset → Data Validation → KPI Calculation
 → Structured Results → Business Insights
 
 ## Sample Analytics Results
-
+![CommerceIQ Analytics Demo](demo.jpg)
 | Metric | Result |
 |---|---:|
 | Revenue | $380.00 |
